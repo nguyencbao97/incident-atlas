@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try a neural network that routes fictional Microsoft 365 support incidents using ticket text and five service metrics.">
+  <meta property="og:image" content="https://nguyencbao97.github.io/incident-atlas/benchmark.svg">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Incident Atlas · Microsoft 365 incident triage</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="examples.js"></script>
+  <script defer src="engine.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand"><svg width="36" height="36" viewBox="0 0 70 70" aria-hidden="true" fill="#264ef4">
+        <path d="M10 60L34 35 10 10M34 35L59 10M34 35L59 60" stroke="#264ef4" stroke-width="6" fill="none"/>
+        <circle cx="10" cy="10" r="9"/><circle cx="10" cy="60" r="9"/><circle cx="34" cy="35" r="11"/>
+        <circle cx="59" cy="60" r="9"/><circle cx="59" cy="10" r="10" fill="#f05532"/>
+      </svg>Incident Atlas</div>
+      <nav aria-label="Workspace">
+        <button aria-pressed="true" id="labTab">Triage lab</button>
+        <button aria-pressed="false" id="resultsTab">Model results</button>
+      </nav>
+      <a class="github" href="https://github.com/nguyencbao97/incident-atlas" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>Please enable JavaScript to run the trained model in this browser.</noscript>
+    <section id="lab" aria-labelledby="labTitle">
+      <div class="intro">
+        <div class="eyebrow"><span></span> Microsoft 365 · Synthetic incident lab</div>
+        <h1 id="labTitle">Which team should investigate?</h1>
+        <p>Change a ticket or a service metric to see the model rerank five support teams.</p>
+      </div>
+      <div class="grid">
+        <section class="panel ticket">
+          <div class="sectionHead"><h2>Support ticket</h2><button class="link" id="reset">Reset sample ↺</button></div>
+          <label for="scenario" class="sr">Sample incident</label>
+          <select id="scenario"></select>
+          <label for="text" class="sr">Ticket description</label>
+          <textarea id="text" rows="3" maxlength="800" spellcheck="false" placeholder="Enter a fictional Microsoft 365 issue"></textarea>
+          <p class="hint">Use fictional details only. Inference runs in your browser.</p>
+        </section>
+        <section class="panel result" aria-labelledby="routeLabel">
+          <div class="sectionHead">
+            <h2 id="routeLabel">Routing suggestion</h2>
+            <div id="decision" class="decision"></div>
+          </div>
+          <div aria-live="polite" aria-atomic="true"><div id="route"></div><p id="reason"></p></div>
+          <div id="bars"></div>
+          <div class="resultFoot">
+            <p>Scores rank the teams. They do not measure the likelihood that a diagnosis is correct.</p>
+            <button id="explain" aria-expanded="false" aria-controls="policy">Review criteria <span>+</span></button>
+          </div>
+          <div id="policy" hidden></div>
+        </section>
+        <section class="panel metrics">
+          <div class="sectionHead"><h2>Service metrics</h2><button class="link" id="normal">Use typical values</button></div>
+          <p class="hint">Share of affected events or devices in a fictional service snapshot.</p>
+          <div id="sliders"></div>
+          <div id="comparison"></div>
+        </section>
+        <section class="panel evidence">
+          <div class="sectionHead"><h2>What influenced the ranking?</h2></div>
+          <p class="hint" id="contrast"></p>
+          <div id="effects"></div>
+          <details><summary>How to read these values</summary>
+            <p>Each run removes one word or resets one metric to its typical value. A positive number means the original input increased the raw score gap between the leading two teams. Negative numbers favored the runner-up. These changes overlap and should not be added together.</p>
+          </details>
+        </section>
+      </div>
+      <section class="cases">
+        <div class="sectionHead"><h2>Similar resolved tickets</h2><span>25 fictional cases</span></div>
+        <p>Open a case to see what worked in that example. The model uses a separate reference library for these matches.</p>
+        <div id="matches"></div>
+      </section>
+    </section>
+    <section id="results" hidden aria-labelledby="resultsTitle">
+      <div class="intro">
+        <div class="eyebrow"><span></span> Offline evaluation · Synthetic data</div>
+        <h1 id="resultsTitle">How well did it route tickets?</h1>
+        <p>900 training examples, 300 for calibration and 300 held back for testing. Each split uses separate symptom templates.</p>
+      </div>
+      <div class="summary" id="summary"></div>
+      <div class="resultGrid">
+        <section class="panel"><h2>Model comparison</h2><div id="benchmark"></div>
+          <p class="note" id="gain"></p></section>
+        <section class="panel matrix"><h2>Which teams got mixed up?</h2>
+          <p class="hint">Rows show the intended team. Columns show the top prediction across all 300 test tickets.</p>
+          <div id="confusion"></div>
+        </section>
+        <section class="panel"><h2>When does it defer?</h2><div id="quality"></div></section>
+        <section class="panel"><h2>Independent challenge</h2><div id="challenge"></div></section>
+      </div>
+      <p class="note">These are generated English-language tickets. The test examples share writing patterns and service assumptions. Evaluate real incident data separately before considering deployment.</p>
+    </section>
+    <footer><span>Incident Atlas · Bao Nguyen</span><span>Decision support only. No ticket is created or assigned.</span></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title description">
+  <title id="title">Incident Atlas — Microsoft 365 incident triage</title>
+  <desc id="description">Top-1 accuracy across 300 held-out synthetic tickets. Text alone scored 95.3%, metrics alone 79.0%, combined linear 96.7% and combined neural net 97.3%. The neural net ranked the correct queue first for 292 tickets.</desc>
+  <rect width="1280" height="640" fill="#f6f6ef"/>
+  <g font-family="Inter, Arial, sans-serif" fill="#102037">
+    <g transform="translate(60 53)" fill="#264ef4">
+      <path d="M10 60L34 35 10 10M34 35L59 10M34 35L59 60" stroke="#264ef4" stroke-width="6" fill="none" stroke-linejoin="round"/>
+      <circle cx="10" cy="10" r="9"/>
+      <circle cx="10" cy="60" r="9"/>
+      <circle cx="34" cy="35" r="11"/>
+      <circle cx="59" cy="60" r="9"/>
+      <circle cx="59" cy="10" r="10" fill="#f05532"/>
+    </g>
+    <text x="148" y="115" font-size="78" font-weight="700" letter-spacing="-4">Incident Atlas</text>
+    <text x="60" y="180" font-size="36" letter-spacing="-1" fill="#394c64">Microsoft 365 incident triage</text>
+
+    <g text-anchor="end">
+      <text x="1218" y="112" font-size="72" font-weight="700" letter-spacing="-3" fill="#264ef4">292 / 300</text>
+      <text x="1218" y="152" font-size="24" font-weight="600">tickets with the right team ranked first</text>
+      <text x="1218" y="184" font-size="23" fill="#47596d">Neural net · Synthetic test data</text>
+    </g>
+
+    <path d="M60 223H1220" fill="none" stroke="#b4bdc6" stroke-width="2"/>
+    <g font-size="21" font-weight="600" letter-spacing="2.3" fill="#47596d">
+      <text x="60" y="273">MODEL COMPARISON</text>
+      <text x="1220" y="273" text-anchor="end">TOP-1 ACCURACY</text>
+    </g>
+    <g fill="#dee4e8">
+      <rect x="410" y="311" width="660" height="34"/>
+      <rect x="410" y="390" width="660" height="34"/>
+      <rect x="410" y="469" width="660" height="34"/>
+      <rect x="410" y="548" width="660" height="34"/>
+    </g>
+    <!-- Shared scale of 660 px for 100%. Bar lengths use the unrounded scores in evaluation.json. -->
+    <g fill="#576d86">
+      <rect x="410" y="311" width="629.2" height="34"/>
+      <rect x="410" y="390" width="521.4" height="34"/>
+      <rect x="410" y="469" width="638" height="34"/>
+      <rect x="410" y="548" width="642.4" height="34" fill="#264ef4"/>
+    </g>
+    <g font-size="29" font-weight="500" letter-spacing="-0.8">
+      <text x="60" y="338">Text alone</text>
+      <text x="60" y="417">Metrics alone</text>
+      <text x="60" y="496">Combined linear</text>
+      <text x="60" y="575" font-weight="700" fill="#264ef4">Combined neural net</text>
+    </g>
+    <g font-size="34" text-anchor="end" font-weight="600" letter-spacing="-1">
+      <text x="1220" y="340">95.3%</text>
+      <text x="1220" y="419">79.0%</text>
+      <text x="1220" y="498">96.7%</text>
+      <text x="1220" y="577" font-weight="700" fill="#264ef4">97.3%</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,858 @@
+[
+  {
+    "text": "Uploading to the Teams folder fails even for a tiny document. It happened again this afternoon.",
+    "metrics": [
+      16.31,
+      1.05,
+      6.01,
+      0.83,
+      1.23
+    ],
+    "scores": [
+      0.2849978606320721,
+      0.04831272501840078,
+      0.10808609812171831,
+      0.48918008563954185,
+      0.06942323058826688
+    ],
+    "set": [],
+    "suggested": false
+  },
+  {
+    "text": "We edited the same document and now OneDrive shows conflicting versions.",
+    "metrics": [
+      1.55,
+      0.94,
+      6.5,
+      30.36,
+      0.22
+    ],
+    "scores": [
+      0.001214388038389995,
+      0.0033615785204275045,
+      0.0033685068667935374,
+      0.9895521656273557,
+      0.0025033609470333585
+    ],
+    "set": [
+      3
+    ],
+    "suggested": true
+  },
+  {
+    "text": "The meeting is in Teams but the invite never made it to my inbox.",
+    "metrics": [
+      2.2,
+      27.03,
+      3.58,
+      2.61,
+      0.46
+    ],
+    "scores": [
+      0.018761552920131794,
+      0.8961580591979332,
+      0.005451350341584769,
+      0.016825045934676125,
+      0.06280399160567395
+    ],
+    "set": [
+      1
+    ],
+    "suggested": true
+  },
+  {
+    "text": "The reset worked but my account is still locked. It worked yesterday.",
+    "metrics": [
+      12.67,
+      1.01,
+      5.2,
+      2.54,
+      0.32
+    ],
+    "scores": [
+      0.8184455736059677,
+      0.032432091749471356,
+      0.021255386658316503,
+      0.10526496188058543,
+      0.022601986105659045
+    ],
+    "set": [
+      0
+    ],
+    "suggested": true
+  },
+  {
+    "text": "Outlook opens fine but yesterday's mail is only arriving now. I tried again a few minutes later with the same result.",
+    "metrics": [
+      25.4,
+      5.64,
+      8.78,
+      1.81,
+      0.61
+    ],
+    "scores": [
+      0.2470109432212112,
+      0.6307858029620201,
+      0.059989908044734946,
+      0.03529422570754553,
+      0.026919120064488225
+    ],
+    "set": [
+      1
+    ],
+    "suggested": true
+  },
+  {
+    "text": "Opening OneDrive takes me straight back to the sign-in form. It worked earlier today.",
+    "metrics": [
+      25.85,
+      0.57,
+      2.83,
+      12.05,
+      0.76
+    ],
+    "scores": [
+      0.8311254860251047,
+      0.004639510982387696,
+      0.011276663280061772,
+      0.13114008054333529,
+      0.02181825916911051
+    ],
+    "set": [
+      0
+    ],
+    "suggested": true
+  },
+  {
+    "text": "People on my Teams call say my voice breaks up on the VPN.",
+    "metrics": [
+      16.59,
+      1.67,
+      4.73,
+      2.97,
+      0.8
+    ],
+    "scores": [
+      0.014956596474968133,
+      0.001983353327238895,
+      0.0027856586821682038,
+      0.005772777015613368,
+      0.9745016145000113
+    ],
+    "set": [
+      4
+    ],
+    "suggested": true
+  },
+  {
+    "text": "Outlook opens fine but yesterday's mail is only arriving now.",
+    "metrics": [
+      1.18,
+      6.52,
+      9.63,
+      2.47,
+      1.25
+    ],
+    "scores": [
+      0.017223278494786973,
+      0.7421258361686701,
+      0.10110812583252853,
+      0.09663422403578696,
+      0.04290853546822749
+    ],
+    "set": [
+      1
+    ],
+    "suggested": true
+  },
+  {
+    "text": "The meeting is in Teams but the invite never made it to my inbox. I tried again a few minutes later with the same result.",
+    "metrics": [
+      20.65,
+      28.81,
+      10.2,
+      3.73,
+      0.16
+    ],
+    "scores": [
+      0.09822557301878274,
+      0.855329768210336,
+      0.010888213329328043,
+      0.012648870977547678,
+      0.022907574464005574
+    ],
+    "set": [
+      1
+    ],
+    "suggested": true
+  },
+  {
+    "text": "My local spreadsheet is a day behind the copy on SharePoint. It worked yesterday.",
+    "metrics": [
+      1.63,
+      2.48,
+      3.55,
+      17.83,
+      0.47
+    ],
+    "scores": [
+      0.0015908561588641307,
+      0.0035332576595486728,
+      0.0015023173025920065,
+      0.9905085363371282,
+      0.0028650325418668712
+    ],
+    "set": [
+      3
+    ],
+    "suggested": true
+  },
+  {
+    "text": "I can join the meeting but cannot open the shared recording. I reported this last week and it is back.",
+    "metrics": [
+      2.24,
+      1.02,
+      7.33,
+      1.24,
+      0.66
+    ],
+    "scores": [
+      0.10074195544131233,
+      0.2073690506324579,
+      0.22772331819292643,
+      0.2707149500946754,
+      0.19345072563862795
+    ],
+    "set": [],
+    "suggested": false
+  },
+  {
+    "text": "I lose the connection to OneDrive as soon as I join the office Wi-Fi. I have tried three times.",
+    "metrics": [
+      8.69,
+      1.04,
+      1.93,
+      2.47,
+      7.76
+    ],
+    "scores": [
+      0.0013111912580326963,
+      0.0004807213577358639,
+      0.0004989562444441513,
+      0.0008671659810880291,
+      0.9968419651586993
+    ],
+    "set": [
+      4
+    ],
+    "suggested": true
+  },
+  {
+    "text": "I keep approving the prompt in Authenticator and getting sent straight back to the sign-in screen.",
+    "metrics": [
+      21.3,
+      0.9,
+      4.8,
+      2.1,
+      0.3
+    ],
+    "scores": [
+      0.9946483328346222,
+      0.0015672177575827824,
+      0.0015159419086703291,
+      0.0007881140169387624,
+      0.0014803934821857982
+    ],
+    "set": [
+      0
+    ],
+    "suggested": true
+  },
+  {
+    "text": "Mail to outside recipients is sitting in the transport queue. Internal delivery is fine.",
+    "metrics": [
+      1.8,
+      26.2,
+      4.1,
+      1.7,
+      0.4
+    ],
+    "scores": [
+      0.006398216423745445,
+      0.9581360678398052,
+      0.010483358372947654,
+      0.004887294379183111,
+      0.020095062984318703
+    ],
+    "set": [
+      1
+    ],
+    "suggested": true
+  },
+  {
+    "text": "The training room is freezing again. Could somebody check the thermostat before the afternoon session?",
+    "metrics": [
+      2.2,
+      1.4,
+      3.8,
+      2.5,
+      0.2
+    ],
+    "scores": [
+      0.3091941709666621,
+      0.14244940482300938,
+      0.26917715831815675,
+      0.14127982067250494,
+      0.13789944521966693
+    ],
+    "set": [],
+    "suggested": false
+  },
+  {
+    "text": "We enrolled the new tablets yesterday. Intune still shows them as noncompliant even after the latest check-in.",
+    "metrics": [
+      3.2,
+      1.7,
+      34.6,
+      1.2,
+      0.5
+    ],
+    "scores": [
+      0.004861505918526613,
+      0.009316691586175468,
+      0.980766837063366,
+      0.002835083350293248,
+      0.002219882081638747
+    ],
+    "set": [
+      2
+    ],
+    "suggested": true
+  },
+  {
+    "text": "The SharePoint library has the new folders but OneDrive stopped bringing them down to our laptops.",
+    "metrics": [
+      1.4,
+      0.7,
+      5.1,
+      25.6,
+      0.6
+    ],
+    "scores": [
+      0.0005336165666126611,
+      0.0003886712972454511,
+      0.0007176404601179144,
+      0.9976669781411027,
+      0.0006930935349212177
+    ],
+    "set": [
+      3
+    ],
+    "suggested": true
+  },
+  {
+    "text": "Teams calls get choppy on the office Wi-Fi. I see dropped packets to the gateway even when Teams is closed.",
+    "metrics": [
+      2.3,
+      1.1,
+      4.0,
+      13.5,
+      8.9
+    ],
+    "scores": [
+      0.0012183712286995864,
+      0.0010321737759819733,
+      0.0013102750512724178,
+      0.00605062104236178,
+      0.9903885589016842
+    ],
+    "set": [
+      4
+    ],
+    "suggested": true
+  },
+  {
+    "text": "Outlook keeps asking for a password. The same account gets an invalid credentials error on the Microsoft sign-in page in a browser.",
+    "metrics": [
+      26.7,
+      10.1,
+      5.4,
+      1.9,
+      0.7
+    ],
+    "scores": [
+      0.9960194195580149,
+      0.0013612279254541955,
+      0.0007934587640648405,
+      0.00040271713412272896,
+      0.0014231766183433689
+    ],
+    "set": [
+      0
+    ],
+    "suggested": true
+  },
+  {
+    "text": "My overtime from the last pay period is missing from my paycheck. Can payroll review the hours?",
+    "metrics": [
+      1.5,
+      0.9,
+      4.2,
+      1.9,
+      0.6
+    ],
+    "scores": [
+      0.1256433930973108,
+      0.40864247523578373,
+      0.20921823202730233,
+      0.16874820988284292,
+      0.0877476897567602
+    ],
+    "set": [],
+    "suggested": false
+  },
+  {
+    "text": "The shared mailbox gets incoming mail but every reply comes back saying I lack Send As permission.",
+    "metrics": [
+      2.0,
+      1.2,
+      4.3,
+      2.1,
+      0.4
+    ],
+    "scores": [
+      0.002273310175631773,
+      0.9785729523899606,
+      0.006521208674124698,
+      0.009909517019666993,
+      0.002723011740615971
+    ],
+    "set": [
+      1
+    ],
+    "suggested": true
+  },
+  {
+    "text": "Autopilot stalls at the device setup step on this morning's batch of new laptops.",
+    "metrics": [
+      2.5,
+      1.1,
+      24.2,
+      1.7,
+      0.5
+    ],
+    "scores": [
+      0.005380345749899706,
+      0.0026957009456772566,
+      0.9846913246883711,
+      0.003368487233603364,
+      0.003864141382448609
+    ],
+    "set": [
+      2
+    ],
+    "suggested": true
+  },
+  {
+    "text": "I created a private channel in Teams. The add members button is greyed out even though I own the channel.",
+    "metrics": [
+      2.3,
+      0.8,
+      3.7,
+      2.2,
+      0.3
+    ],
+    "scores": [
+      0.024226549549554884,
+      0.02435084088150712,
+      0.030282977985845866,
+      0.896636978719315,
+      0.024502652863777112
+    ],
+    "set": [],
+    "suggested": false
+  },
+  {
+    "text": "Everyone on the second floor loses connectivity for about a minute at a time. The switch uplink keeps going down.",
+    "metrics": [
+      1.3,
+      1.5,
+      4.4,
+      2.7,
+      11.2
+    ],
+    "scores": [
+      0.23105838312261198,
+      0.025754356058412732,
+      0.02280214294417763,
+      0.03415774355208677,
+      0.6862273743227109
+    ],
+    "set": [],
+    "suggested": false
+  },
+  {
+    "text": "The password reset portal says I have no recovery methods registered. I need to set up a new phone for verification.",
+    "metrics": [
+      2.4,
+      1.0,
+      4.0,
+      1.8,
+      0.4
+    ],
+    "scores": [
+      0.9022443166159486,
+      0.00730958709898402,
+      0.07720163843150152,
+      0.007248349989984572,
+      0.005996107863581078
+    ],
+    "set": [
+      0
+    ],
+    "suggested": true
+  },
+  {
+    "text": "The SharePoint notifications are being generated on time. Exchange message trace shows them queued for nearly an hour before delivery.",
+    "metrics": [
+      2.2,
+      21.5,
+      3.5,
+      11.9,
+      0.8
+    ],
+    "scores": [
+      0.01846367503015095,
+      0.7681214742411945,
+      0.00878174378453873,
+      0.17394318219806637,
+      0.030689924746049424
+    ],
+    "set": [
+      1
+    ],
+    "suggested": true
+  },
+  {
+    "text": "We ran out of packing tape and padded envelopes in shipping. Can purchasing restock them?",
+    "metrics": [
+      1.7,
+      1.2,
+      3.5,
+      1.5,
+      0.5
+    ],
+    "scores": [
+      0.22860434206145291,
+      0.20808186307608176,
+      0.18193428858508456,
+      0.18843134633219832,
+      0.1929481599451825
+    ],
+    "set": [],
+    "suggested": false
+  },
+  {
+    "text": "My laptop never got the required PDF reader. Company Portal lists the installation as failed after three retries.",
+    "metrics": [
+      1.9,
+      1.0,
+      4.9,
+      2.5,
+      0.6
+    ],
+    "scores": [
+      0.0010595840892104144,
+      0.0026382316985020834,
+      0.9936394728603176,
+      0.0011646493466470564,
+      0.0014980620053228028
+    ],
+    "set": [
+      2
+    ],
+    "suggested": true
+  },
+  {
+    "text": "The link in Outlook opens the correct SharePoint site, but members of the site cannot edit the document library. Its permissions changed yesterday.",
+    "metrics": [
+      1.8,
+      9.3,
+      4.2,
+      16.7,
+      0.6
+    ],
+    "scores": [
+      0.002269566503602517,
+      0.015358899217580524,
+      0.0015203920359889496,
+      0.9784466692211533,
+      0.002404473021674643
+    ],
+    "set": [
+      3
+    ],
+    "suggested": true
+  },
+  {
+    "text": "Only one desk has a problem. The Ethernet jack has no link light with either of the two cables we tried.",
+    "metrics": [
+      2.5,
+      0.9,
+      3.7,
+      2.4,
+      0.7
+    ],
+    "scores": [
+      0.20280753202617413,
+      0.3993935174530159,
+      0.08066152020714777,
+      0.20676426955784258,
+      0.11037316075581972
+    ],
+    "set": [],
+    "suggested": false
+  },
+  {
+    "text": "After the access policy rollout, Teams sign-in fails at the MFA step for our whole shift. The sign-in log shows the policy denying access.",
+    "metrics": [
+      28.3,
+      0.9,
+      4.2,
+      12.8,
+      0.5
+    ],
+    "scores": [
+      0.9726729721293673,
+      0.0019263245950197298,
+      0.007444118307907021,
+      0.012977612421344159,
+      0.004978972546361899
+    ],
+    "set": [
+      0
+    ],
+    "suggested": true
+  },
+  {
+    "text": "Incoming messages from several suppliers are landing in quarantine today. Can you review the spam verdicts?",
+    "metrics": [
+      2.6,
+      16.9,
+      3.9,
+      1.6,
+      0.4
+    ],
+    "scores": [
+      0.0020550496332216043,
+      0.992291659711691,
+      0.0018924037611748473,
+      0.0013038073957094406,
+      0.0024570794982031394
+    ],
+    "set": [
+      1
+    ],
+    "suggested": true
+  },
+  {
+    "text": "My cafeteria meal plan was charged twice for the same lunch. Who can issue a refund?",
+    "metrics": [
+      1.9,
+      0.6,
+      4.4,
+      2.4,
+      0.3
+    ],
+    "scores": [
+      0.13120603708746278,
+      0.11463427303380377,
+      0.07946435187218981,
+      0.6024583610263027,
+      0.07223697698024101
+    ],
+    "set": [],
+    "suggested": false
+  },
+  {
+    "text": "Outlook works on my desktop. The managed phones lost their email profiles after the latest Intune configuration push.",
+    "metrics": [
+      2.1,
+      10.8,
+      29.4,
+      2.1,
+      0.3
+    ],
+    "scores": [
+      0.007380584878313714,
+      0.3202374631767003,
+      0.6205975855633137,
+      0.033551331782538774,
+      0.0182330345991335
+    ],
+    "set": [],
+    "suggested": false
+  },
+  {
+    "text": "OneDrive is creating duplicate copies instead of merging our edits to the same workbook. Several people have sync conflicts.",
+    "metrics": [
+      2.3,
+      1.3,
+      4.7,
+      20.1,
+      0.5
+    ],
+    "scores": [
+      0.0008745561662479203,
+      0.0006586913742108283,
+      0.0010396429712906002,
+      0.9964339749371821,
+      0.0009931345510685499
+    ],
+    "set": [
+      3
+    ],
+    "suggested": true
+  },
+  {
+    "text": "The branch VPN tunnel keeps dropping. We measured heavy packet loss on the circuit to the main office.",
+    "metrics": [
+      1.9,
+      1.2,
+      4.4,
+      2.8,
+      12.1
+    ],
+    "scores": [
+      0.002365144032049246,
+      0.0011652196358621753,
+      0.0013458799611041571,
+      0.0013691127619377525,
+      0.9937546436090468
+    ],
+    "set": [
+      4
+    ],
+    "suggested": true
+  },
+  {
+    "text": "Several new hires can enter their passwords but never receive the second factor prompt during account setup.",
+    "metrics": [
+      17.9,
+      0.8,
+      4.6,
+      1.6,
+      0.2
+    ],
+    "scores": [
+      0.984398373919203,
+      0.0019799450757488762,
+      0.010394773877038391,
+      0.0015957360679247875,
+      0.0016311710600849416
+    ],
+    "set": [
+      0
+    ],
+    "suggested": true
+  },
+  {
+    "text": "Our distribution list stopped expanding. Senders get a nondelivery report saying the group rejects their messages.",
+    "metrics": [
+      1.4,
+      19.6,
+      3.5,
+      2.2,
+      0.4
+    ],
+    "scores": [
+      0.0007204827743866039,
+      0.9950447127365611,
+      0.001264864069349625,
+      0.0012226716745827346,
+      0.0017472687451199377
+    ],
+    "set": [
+      1
+    ],
+    "suggested": true
+  },
+  {
+    "text": "The electric car charger in the visitor parking lot has a broken plug. Please arrange a repair.",
+    "metrics": [
+      2.0,
+      1.5,
+      4.8,
+      2.1,
+      0.6
+    ],
+    "scores": [
+      0.20563389908473917,
+      0.2080342328735223,
+      0.19657820757386202,
+      0.2041676384249502,
+      0.18558602204292615
+    ],
+    "set": [],
+    "suggested": false
+  },
+  {
+    "text": "The new disk encryption policy never applied to our Windows fleet. The management console reports a configuration conflict.",
+    "metrics": [
+      2.9,
+      1.4,
+      27.3,
+      2.0,
+      0.5
+    ],
+    "scores": [
+      0.006812365751835716,
+      0.005076484371062257,
+      0.9804082413067788,
+      0.004993272102430751,
+      0.0027096364678922766
+    ],
+    "set": [
+      2
+    ],
+    "suggested": true
+  },
+  {
+    "text": "Staff can see changes in the web version of the team notebook. The shared OneNote sections have not synced since Monday.",
+    "metrics": [
+      2.0,
+      1.0,
+      3.8,
+      19.6,
+      0.6
+    ],
+    "scores": [
+      0.008114710136689735,
+      0.0632875735360706,
+      0.018741314026567403,
+      0.8963915085684352,
+      0.013464893732237103
+    ],
+    "set": [],
+    "suggested": false
+  },
+  {
+    "text": "The router shows a spike in dropped packets on the WAN interface and every website takes ages to load.",
+    "metrics": [
+      2.4,
+      1.2,
+      4.3,
+      2.6,
+      7.4
+    ],
+    "scores": [
+      0.022516253663560772,
+      0.4185205849026047,
+      0.0597366477666028,
+      0.07917139398283438,
+      0.4200551196843973
+    ],
+    "set": [],
+    "suggested": false
+  }
+]

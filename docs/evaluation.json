@@ -1,0 +1,127 @@
+{
+  "seed": 41,
+  "train": 900,
+  "calibration": 300,
+  "alpha": 0.1,
+  "labels": [
+    "Identity",
+    "Messaging",
+    "Endpoint",
+    "Collaboration",
+    "Network"
+  ],
+  "test": {
+    "accuracy": 0.9733333333333334,
+    "macroF1": 0.9732407377127045,
+    "count": 300,
+    "correct": 292,
+    "setCoverage": 0.7766666666666666,
+    "setSize": 0.7833333333333333,
+    "suggested": 235,
+    "suggestedCorrect": 233,
+    "outOfScope": 0,
+    "outOfScopeReviewed": 0,
+    "confusion": [
+      [
+        56,
+        0,
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        58,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        60,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        58,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        60
+      ]
+    ]
+  },
+  "baselines": {
+    "text": {
+      "accuracy": 0.9533333333333334,
+      "macroF1": 0.9531418148654811
+    },
+    "metrics": {
+      "accuracy": 0.79,
+      "macroF1": 0.7903006202798
+    },
+    "linear": {
+      "accuracy": 0.9666666666666667,
+      "macroF1": 0.9667745786839326
+    }
+  },
+  "features": 1010,
+  "parameters": 32965,
+  "challenge": {
+    "accuracy": 0.96,
+    "macroF1": 0.9595959595959596,
+    "count": 25,
+    "correct": 24,
+    "setCoverage": 0.76,
+    "setSize": 0.76,
+    "suggested": 19,
+    "suggestedCorrect": 19,
+    "outOfScope": 5,
+    "outOfScopeReviewed": 5,
+    "confusion": [
+      [
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        4
+      ]
+    ]
+  }
+}
