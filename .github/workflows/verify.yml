@@ -1,0 +1,48 @@
+name: Verify Incident Atlas
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  model:
+    name: Retrain and verify browser predictions
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Test committed model
+        run: node --test tests/engine.test.cjs
+      - name: Check corpus, calibration and evaluation
+        run: |
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -r requirements.txt
+          .venv/bin/python -m unittest discover -s tests -p 'test_*.py'
+      - name: Export a fresh model and compare to scikit-learn
+        run: |
+          .venv/bin/python ml/train.py --out .retrained
+          ATLAS_ARTIFACTS=.retrained node --test tests/engine.test.cjs
+  browser:
+    name: Test interactive demo in Chrome
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check mobile layouts and offline interaction
+        run: |
+          python3 -m venv "$RUNNER_TEMP/browser"
+          "$RUNNER_TEMP/browser/bin/pip" install playwright==1.62.0
+          "$RUNNER_TEMP/browser/bin/python" tests/browser_smoke.py
