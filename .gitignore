@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.retrained/
+.env*
+*.log
+*.csv
+*.har
+*.pem
+*.key
+private/
+node_modules/
+.DS_Store
