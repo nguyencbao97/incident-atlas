@@ -1,0 +1,177 @@
+[
+  {
+    "id": "IA-101",
+    "label": "Identity",
+    "text": "Outlook keeps asking us to sign in every hour even after we approve the prompt on our phones.",
+    "resolution": "Sign-in logs showed an hourly session limit applied to the wrong group. Correcting the assignment stopped the repeated prompts.",
+    "metrics": [23.8, 1.4, 3.9, 3.2, 0.4]
+  },
+  {
+    "id": "IA-102",
+    "label": "Messaging",
+    "text": "Customers say they got yesterday's quotes this morning, even though Outlook shows them as sent on time.",
+    "resolution": "Message traces showed that the receiving gateway temporarily rejected deliveries to one domain. Its queue cleared and the next test message arrived within a minute.",
+    "metrics": [1.7, 15.6, 3.5, 1.0, 0.6]
+  },
+  {
+    "id": "IA-103",
+    "label": "Endpoint",
+    "text": "The new laptops say they need encryption before we can open Teams, but the drives already show as encrypted.",
+    "resolution": "The devices had last reported their status before encryption finished. A fresh Intune check-in updated the records and restored access.",
+    "metrics": [10.6, 0.8, 34.2, 2.9, 0.3]
+  },
+  {
+    "id": "IA-104",
+    "label": "Collaboration",
+    "text": "OneDrive shows a red X on the project folder we moved into a deeper set of subfolders.",
+    "resolution": "Only files with long paths failed to sync. The site owner shortened the folder names and the pending files finished uploading.",
+    "metrics": [1.9, 1.1, 5.3, 28.4, 0.4]
+  },
+  {
+    "id": "IA-105",
+    "label": "Network",
+    "text": "Teams calls freeze in the conference room, but the same laptops work fine at our desks.",
+    "resolution": "Call quality reports linked the dropouts to one wireless access point. Replacing its faulty uplink cable brought packet loss back down.",
+    "metrics": [2.6, 0.9, 4.6, 4.7, 11.2]
+  },
+  {
+    "id": "IA-106",
+    "label": "Collaboration",
+    "text": "We can read the SharePoint files, but nobody can upload changes to this particular site.",
+    "resolution": "The site had reached its storage limit. The owner archived completed projects and verified that edits synced again.",
+    "metrics": [2.2, 1.6, 3.8, 18.7, 0.6]
+  },
+  {
+    "id": "IA-107",
+    "label": "Network",
+    "text": "Outlook says disconnected and SharePoint pages time out whenever I connect through the office VPN.",
+    "resolution": "Only sessions on one VPN gateway showed heavy packet loss. The network team moved those sessions to a healthy gateway and confirmed both services recovered.",
+    "metrics": [7.4, 2.1, 3.7, 12.9, 9.6]
+  },
+  {
+    "id": "IA-108",
+    "label": "Identity",
+    "text": "I got a replacement phone and my MFA requests still go to the old one.",
+    "resolution": "The account still listed the retired phone as its default sign-in method. The help desk verified the user's identity and completed enrollment on the replacement.",
+    "metrics": [8.9, 0.7, 7.2, 1.6, 0.2]
+  },
+  {
+    "id": "IA-109",
+    "label": "Endpoint",
+    "text": "Company Portal suddenly marks every laptop in our pilot group as out of compliance after the update.",
+    "resolution": "The minimum operating system version in the pilot policy was ahead of the build available to the group. The rollout team aligned the deployment schedule and confirmed the devices passed.",
+    "metrics": [7.3, 1.8, 39.5, 3.6, 0.5]
+  },
+  {
+    "id": "IA-110",
+    "label": "Messaging",
+    "text": "Messages to the shared support inbox are bouncing, but individual mailboxes still receive email.",
+    "resolution": "The delivery reports identified a full shared mailbox. The mailbox owner completed an approved archive and a test message arrived successfully.",
+    "metrics": [1.4, 6.8, 4.1, 1.7, 0.8]
+  },
+  {
+    "id": "IA-111",
+    "label": "Network",
+    "text": "Everyone on the second floor keeps getting kicked out of meetings when the morning shift starts.",
+    "resolution": "The affected calls shared a congested wireless channel. Redistributing nearby access points across channels stopped the morning dropouts.",
+    "metrics": [3.8, 1.3, 4.5, 5.9, 13.7]
+  },
+  {
+    "id": "IA-112",
+    "label": "Messaging",
+    "text": "Meeting invitations take half an hour to appear, but regular emails arrive right away.",
+    "resolution": "The trace showed calendar messages taking an extra trip through a filtering service. The mail team corrected the duplicate routing rule and confirmed normal delivery times.",
+    "metrics": [2.6, 19.3, 3.6, 2.4, 0.5]
+  },
+  {
+    "id": "IA-113",
+    "label": "Collaboration",
+    "text": "Our channel opens in Teams, but the Files tab says access denied for everyone who joined this week.",
+    "resolution": "The linked SharePoint folder had separate permissions that omitted the new members. The site owner restored the intended permission inheritance and tested with a new member.",
+    "metrics": [2.8, 0.7, 4.9, 13.5, 0.4]
+  },
+  {
+    "id": "IA-114",
+    "label": "Identity",
+    "text": "Several contractors can sign in to their company accounts but get stuck switching to our Teams workspace.",
+    "resolution": "Entra logs traced the failures to guest invitations redeemed with a different account. The sponsor confirmed the correct addresses and the guests completed the invitation process again.",
+    "metrics": [20.5, 0.6, 4.4, 6.1, 0.7]
+  },
+  {
+    "id": "IA-115",
+    "label": "Endpoint",
+    "text": "Outlook on my work phone says the device needs to be managed even though Company Portal is installed.",
+    "resolution": "The management console showed an incomplete enrollment. Finishing the work profile setup allowed the phone to report compliance and open Outlook.",
+    "metrics": [6.8, 0.9, 18.4, 1.4, 0.3]
+  },
+  {
+    "id": "IA-116",
+    "label": "Messaging",
+    "text": "Email from our ticketing system stopped reaching staff after the weekend maintenance window.",
+    "resolution": "The relay logs showed the sending service still presented its retired certificate. After the service owner selected the renewed certificate, queued notifications resumed.",
+    "metrics": [3.6, 28.7, 3.3, 2.3, 0.9]
+  },
+  {
+    "id": "IA-117",
+    "label": "Endpoint",
+    "text": "New hires are stuck on the device setup screen while it waits for one required app.",
+    "resolution": "Intune recorded successful installations followed by repeated detection failures. The packaging team corrected the version check and the next enrollment completed.",
+    "metrics": [2.9, 1.3, 23.6, 1.8, 0.6]
+  },
+  {
+    "id": "IA-118",
+    "label": "Network",
+    "text": "OneDrive uploads stall at the branch office and resume as soon as we switch to mobile hotspots.",
+    "resolution": "The branch router showed upload errors during large transfers. Repairing the provider connection cleared the errors and the same files synced over office Wi-Fi.",
+    "metrics": [2.4, 1.6, 3.2, 17.8, 8.2]
+  },
+  {
+    "id": "IA-119",
+    "label": "Identity",
+    "text": "Since the department transfer, new team members get an access policy error across Outlook, Teams and OneDrive.",
+    "resolution": "The sign-in records named a policy assigned through an outdated department group. Correcting the membership rule restored the intended access for transferred staff.",
+    "metrics": [32.8, 1.7, 5.0, 10.2, 0.5]
+  },
+  {
+    "id": "IA-120",
+    "label": "Collaboration",
+    "text": "Our spreadsheet keeps opening read-only, and everyone sees the name of a colleague who already closed it.",
+    "resolution": "The document library showed an outstanding checkout from an interrupted editing session. The owner checked in the last saved version and confirmed that coauthoring resumed.",
+    "metrics": [1.8, 0.5, 4.1, 7.9, 0.4]
+  },
+  {
+    "id": "IA-121",
+    "label": "Endpoint",
+    "text": "My computer is online, but Company Portal says it has not checked in for over a week.",
+    "resolution": "The device log showed the management service had stopped after a failed upgrade. A repair restored its scheduled check-ins and updated the compliance record.",
+    "metrics": [4.4, 1.0, 26.1, 3.8, 0.7]
+  },
+  {
+    "id": "IA-122",
+    "label": "Identity",
+    "text": "Users signing in through our company portal get an invalid signature error before they reach Microsoft 365.",
+    "resolution": "The sign-in failures began during a federation certificate rollover. The identity team synchronized the updated signing metadata and verified the next sign-ins succeeded.",
+    "metrics": [36.7, 1.1, 5.5, 4.6, 0.9]
+  },
+  {
+    "id": "IA-123",
+    "label": "Messaging",
+    "text": "Our department mailing list accepts messages, but the team gets them all at once late in the afternoon.",
+    "resolution": "The distribution group was waiting for approval from a single moderator. The group owner added the approved backup moderator and verified the pending messages were released.",
+    "metrics": [1.2, 23.4, 3.9, 1.3, 0.3]
+  },
+  {
+    "id": "IA-124",
+    "label": "Collaboration",
+    "text": "OneDrive stopped syncing our shared library after we added a required field to the SharePoint site.",
+    "resolution": "All stalled documents were missing the new field. The library owner filled in the missing values and confirmed the sync queue cleared.",
+    "metrics": [2.1, 1.3, 4.4, 33.1, 0.8]
+  },
+  {
+    "id": "IA-125",
+    "label": "Network",
+    "text": "The sign-in page barely loads on office Wi-Fi, but my phone opens it immediately on cellular.",
+    "resolution": "Several office devices lost packets on the same switch port serving the wireless access point. Replacing the damaged cable restored normal page loads.",
+    "metrics": [12.1, 2.2, 5.4, 5.3, 10.4]
+  }
+]
